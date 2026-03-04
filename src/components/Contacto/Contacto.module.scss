@@ -1,0 +1,35 @@
+.contacto {
+  margin-bottom: 2rem;
+  padding-left: 1rem;
+  border-left: 4px solid #0d9488;
+}
+
+.nombre {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 0.35rem 0;
+  letter-spacing: -0.02em;
+}
+
+.linea {
+  border: none;
+  border-top: 2px solid #e2e8f0;
+  margin: 0.5rem 0 0.6rem 0;
+  max-width: 120px;
+}
+
+.titulo {
+  color: #0d9488;
+  font-weight: 600;
+  font-size: 1rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.direccion,
+.telefono,
+.email {
+  color: #475569;
+  font-size: 0.9rem;
+  margin: 0.2rem 0;
+}

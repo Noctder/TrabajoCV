@@ -1,0 +1,37 @@
+.seccion {
+  margin-bottom: 0;
+}
+
+.titulo {
+  color: #0d9488;
+  font-weight: 700;
+  font-size: 1rem;
+  margin: 0 0 0.6rem 0;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid #0d9488;
+  display: inline-block;
+}
+
+.texto {
+  color: #334155;
+  font-size: 0.9rem;
+  margin: 0;
+
+  a {
+    color: #0f766e;
+    text-decoration: none;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    background: #f0fdfa;
+    border: 1px solid #99f6e4;
+    margin-right: 0.5rem;
+    display: inline-block;
+    margin-bottom: 0.35rem;
+    transition: background 0.2s, border-color 0.2s;
+
+    &:hover {
+      background: #ccfbf1;
+      border-color: #5eead4;
+    }
+  }
+}
